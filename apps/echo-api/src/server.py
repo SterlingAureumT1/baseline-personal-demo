@@ -5,7 +5,7 @@ import json
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         if self.path == "/":
-            payload = {"app": "echo-api", "version": "v1"}
+            payload = {"app": "echo-api", "version": "v2"}
         elif self.path == "/health":
             payload = {"status": "ok"}
         else:
