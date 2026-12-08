@@ -4,7 +4,12 @@
     "dev": "aws-dev",
     "test": "aws-test"
   },
-  "additional_apps": {},
+  "additional_apps": {
+    "echo-api": {
+    "source_check": ["docker", "build", "."],
+    "deployments": {"aws-dev": "deploy"}
+    }
+  },
   "paths": {
     "application": [
       "apps/demo-api/src/",
