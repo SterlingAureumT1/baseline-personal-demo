@@ -20,7 +20,7 @@ spec:
           type: RuntimeDefault
       containers:
         - name: echo-api
-          image: ghcr.io/sterlingaureumt1/baseline-personal-demo/echo-api@sha256:4dc89fa6d39ad6b71f26ccf3e56cfaf5e9aa1e256b8d492a7f0a150b7779285c
+          image: ghcr.io/sterlingaureumt1/baseline-personal-demo/echo-api@sha256:315ff9dc742a85cbd239bed1011407d3b44c20d33bea742779a5e69cb79c3d15
           ports:
             - name: http
               containerPort: 8080
