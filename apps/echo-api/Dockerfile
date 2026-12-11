@@ -2,7 +2,9 @@ FROM python:3.12-slim-trixie
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends --only-upgrade \
+        libc-bin libc6 \
         libssl3t64 openssl openssl-provider-legacy libzstd1 \
+    && dpkg-query -W libc-bin libc6 \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
