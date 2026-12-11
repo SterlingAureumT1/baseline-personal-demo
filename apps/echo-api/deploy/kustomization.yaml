@@ -3,3 +3,4 @@ kind: Kustomization
 namespace: startup-apps
 resources:
   - workload.yaml
+  - monitoring.yaml
