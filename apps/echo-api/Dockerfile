@@ -6,6 +6,9 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
+COPY requirements.txt .
+RUN python -m pip install --no-cache-dir -r requirements.txt
+RUN --mount=type=bind,target=/app python -B -m unittest discover -s tests -v
 COPY src/server.py .
 USER 10001:10001
 EXPOSE 8080
