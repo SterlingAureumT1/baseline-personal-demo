@@ -13,7 +13,7 @@ spec:
     repoURL: {{ .Values.git.repoURL | quote }}
     targetRevision: {{ .Values.git.targetRevision | quote }}
     # Reuse the published digest at the commit selected by the local root.
-    path: apps/echo-api/deploy
+    path: apps/echo-api/kustomize
   destination:
     server: https://kubernetes.default.svc
     namespace: startup-apps
