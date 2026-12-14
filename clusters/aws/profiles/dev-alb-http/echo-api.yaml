@@ -12,7 +12,7 @@ spec:
   source:
     repoURL: https://github.com/SterlingAureumT1/baseline-personal-demo.git
     targetRevision: main
-    path: apps/echo-api/deploy
+    path: apps/echo-api/kustomize
   destination:
     server: https://kubernetes.default.svc
     namespace: startup-apps
