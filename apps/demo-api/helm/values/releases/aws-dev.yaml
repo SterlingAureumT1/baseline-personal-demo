@@ -1,11 +1,11 @@
 image:
   repository: ghcr.io/sterlingaureumt1/baseline-personal-demo/demo-api
-  tag: sha-7424fce
-  digest: sha256:c98cba27f5c96676796ccc9379b998bfb0d710fbef6e292b1920a7ee0a00ca39
+  tag: sha-c869316
+  digest: sha256:c85e2409720e81a7a75de62589a7c7eb713e539bf647aa7d73496a60984e63e0
 release:
-  applicationVersion: sha-7424fce
+  applicationVersion: sha-c869316
 delivery:
   sourceRepository: SterlingAureumT1/baseline-personal-demo
-  sourceCommit: 7424fcea11cf5b499a90d72c8c1f8bbd1c549b3a
-  workflowRunId: '47981104184'
+  sourceCommit: c8693161a4a77045832c64076876993d639255b8
+  workflowRunId: '49192113167'
   workflowRunAttempt: '1'
