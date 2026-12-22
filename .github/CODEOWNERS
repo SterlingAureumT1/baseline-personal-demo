@@ -6,6 +6,10 @@
 /infra/ @SterlingAureumT1
 /platform/ @SterlingAureumT1
 /clusters/ @SterlingAureumT1
+/templates/ @SterlingAureumT1
+/components/ @SterlingAureumT1
+/delivery/template-locks/ @SterlingAureumT1
+/delivery/examples/template-integrity/ @SterlingAureumT1
 /delivery/standard/ @SterlingAureumT1
 /scripts/checks/ @SterlingAureumT1
 /scripts/delivery/ @SterlingAureumT1
